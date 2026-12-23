@@ -1,0 +1,67 @@
+{
+ "champion": "Ensemble LGBM+XGB",
+ "selection_n_validation": 40000,
+ "best_params": {
+  "LightGBM": {
+   "colsample_bytree": 0.6943386448447411,
+   "learning_rate": 0.05019819413879483,
+   "min_child_samples": 62.0,
+   "n_estimators": 366.0,
+   "num_leaves": 218.0,
+   "reg_alpha": 0.29155497059177,
+   "reg_lambda": 0.2109943708194116,
+   "subsample": 0.9208787923016158
+  },
+  "XGBoost": {
+   "colsample_bytree": 0.7600340105889054,
+   "gamma": 1.0934205586865593,
+   "learning_rate": 0.042601457381983523,
+   "max_depth": 11.0,
+   "min_child_weight": 2.0,
+   "n_estimators": 367.0,
+   "reg_lambda": 1.083671748925799,
+   "subsample": 0.7580600944007257
+  }
+ },
+ "n_total": 260601,
+ "n_train": 208480,
+ "n_test": 52121,
+ "baseline_acc": 0.5689118614280068,
+ "baseline_macro_f1": 0.24174371015343477,
+ "champ_acc": 0.7459757103662631,
+ "champ_acc_ci": [
+  0.7421955641679937,
+  0.7498129352852018
+ ],
+ "champ_macro_f1": 0.6914880695750097,
+ "champ_macro_f1_ci": [
+  0.6862111352661525,
+  0.6965411176065409
+ ],
+ "champ_recall": [
+  0.5122388059701493,
+  0.8567381626871712,
+  0.6250286631506535
+ ],
+ "champ_qwk": 0.6133224839085122,
+ "champ_logloss": 0.5737338574217404,
+ "champ_pr_auc_g3": 0.7941951770745725,
+ "champ_ece_g3": 0.022808768998139495,
+ "champ_brier_g3": 0.13324458615089343,
+ "twin_free_acc": 0.743430795920958,
+ "random_cv_acc": 0.7299625000000001,
+ "leave_regions_acc": 0.5391706950562133,
+ "leave_regions_macro_f1": 0.4031291068431776,
+ "gains_top20": 0.5016051364365971,
+ "python": "3.13.18",
+ "versions": [
+  "numpy==2.5.3",
+  "pandas==3.0.5",
+  "scipy==1.18.1",
+  "scikit-learn==1.9.1",
+  "xgboost==3.4.1",
+  "lightgbm==4.7.0",
+  "matplotlib==3.11.2",
+  "seaborn==0.13.2"
+ ]
+}
